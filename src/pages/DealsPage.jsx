@@ -99,7 +99,7 @@ const DealsPage = () => {
                     <h4 className="font-bold text-gray-900 text-sm mb-3">
                       {deal.name}
                     </h4>
-                    <div className="flex items-center gap-1 text-success-600 font-bold text-sm bg-success-50 w-fit px-2 py-1 rounded">
+                    <div className="flex items-center gap-1 text-green-600 font-bold text-sm bg-green-50 w-fit px-2 py-1 rounded">
                       <DollarSign className="w-3.5 h-3.5" />
                       {deal.value}
                     </div>

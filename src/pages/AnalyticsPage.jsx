@@ -64,8 +64,8 @@ const AnalyticsPage = () => {
             className="bg-white rounded-xl border border-gray-200 p-6 shadow-sm"
           >
             <div className="flex items-center justify-between mb-4">
-              <div className="p-2 bg-primary-50 rounded-lg">
-                <metric.icon className="w-5 h-5 text-primary-600" />
+              <div className="p-2 bg-slate-50 rounded-lg">
+                <metric.icon className="w-5 h-5 text-blue-600" />
               </div>
               <span
                 className={`text-xs font-medium ${

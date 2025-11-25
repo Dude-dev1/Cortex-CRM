@@ -19,6 +19,7 @@ A modern Customer Relationship Management (CRM) system built with React, Vite, a
 - **React 19**: Frontend framework
 - **Vite**: Build tool and development server
 - **Tailwind CSS**: Utility-first CSS framework
+- **Roboto Font**: Primary typeface
 - **React Router DOM**: Client-side routing
 - **Lucide React**: Icon library
 - **ESLint**: Code linting

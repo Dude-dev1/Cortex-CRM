@@ -15,7 +15,7 @@ const StatCard = ({ title, value, change, icon: Icon, color }) => (
       </p>
       <h3 className="text-2xl font-bold text-gray-900 mt-2">{value}</h3>
       <div className="flex items-center gap-1 mt-2">
-        <span className="text-success-600 text-xs font-medium flex items-center">
+        <span className="text-green-600 text-xs font-medium flex items-center">
           <TrendingUp className="w-3 h-3 mr-1" />
           {change}
         </span>
@@ -45,28 +45,28 @@ const DashboardPage = () => {
           value="1,482"
           change="+12%"
           icon={Users}
-          color="bg-primary-500"
+          color="bg-blue-300"
         />
         <StatCard
           title="Total Revenue"
           value="$48,200"
           change="+8%"
           icon={DollarSign}
-          color="bg-success-500"
+          color="bg-green-300"
         />
         <StatCard
           title="Active Deals"
           value="24"
           change="+2"
           icon={TrendingUp}
-          color="bg-warning-500"
+          color="bg-pink-300"
         />
         <StatCard
           title="Tasks Pending"
           value="12"
           change="-4"
           icon={CheckSquare}
-          color="bg-danger-500"
+          color="bg-red-300"
         />
       </div>
 
